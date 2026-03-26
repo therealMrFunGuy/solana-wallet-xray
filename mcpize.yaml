@@ -1,0 +1,10 @@
+name: solana-wallet-xray
+description: "Analyze any Solana wallet: SOL balance, token holdings, NFT collections, recent transactions, and whale status. Powered by Helius DAS API."
+runtime: typescript
+entry: dist/index.js
+build:
+  command: npm run build
+env:
+  - name: HELIUS_API_KEY
+    required: true
+    description: "Helius API key for Solana RPC and DAS API access"
