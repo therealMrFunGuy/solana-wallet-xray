@@ -1,0 +1,32 @@
+{
+  "name": "solana-wallet-xray",
+  "version": "1.0.0",
+  "description": "MCP server that analyzes any Solana wallet: SOL balance, token holdings, NFT collections, recent transactions, and whale status",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "solana-wallet-xray": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "solana",
+    "blockchain",
+    "wallet",
+    "helius"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.2",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
